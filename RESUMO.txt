@@ -1,0 +1,31 @@
+RESUMO — Heineken Analytics (SQL + Excel)
+==========================================
+
+O QUE FOI FEITO
+- Dataset ficticio (seed 42): 2.732 vendas, 699 dias (jan/2025 a nov/2026),
+  8 produtos, 16 clientes, 5 canais.
+- Modelo estrela em SQLite: 4 dimensoes + fato_vendas, PK/FK, CHECKs, indices.
+- Dataset exportado em data/heineken_vendas.xlsx (5 abas) e CSV.
+- 12 consultas analiticas comentadas em sql/queries.sql e 2 views em sql/views.sql.
+- Banco gerado e validado em db/heineken.db.
+
+COMO RODAR (3 comandos)
+1) ./scripts/validar.sh          # gera dados, cria schema, carrega seed e valida
+2) sqlite3 -header -column db/heineken.db < sql/queries.sql
+3) (opcional) abrir data/heineken_vendas.xlsx no Excel
+
+INSIGHTS PRINCIPAIS
+1) Receita total R$ 1.405.268,11 | volume 55.931 un | ticket medio R$ 514,37.
+2) Chope 50L = 77,1% da receita (R$ 1.083.219,94) com 3,2 mil unidades.
+3) Varejo 44,11% + Atacado 21,81% = 65,9% da receita; E-commerce tem o
+   maior ticket medio (R$ 594,13) e so 10,19% de participacao.
+4) SP lidera com R$ 377.270,04 (26,8%); Sul vem depois (PR, RS, SC).
+5) Pico em nov-dez; vale em jun-ago (sazonalidade de inverno).
+6) Desconto 0-5% concentra 79,3% da receita; desconto >15% tem receita
+   media de R$ 223,29 (canibaliza).
+7) Crescimento jan-nov: +3,48% (652.172,40 -> 674.897,38).
+   Pilsen +7,56% | Chope +3,01% | Sem Alcool -1,03%.
+
+OBSERVACOES
+- Dados 100% ficticios, gerados para estudo. Nao representam a Heineken.
+- 2026 vai ate novembro; comparacoes anuais usam jan-nov (base comparavel).

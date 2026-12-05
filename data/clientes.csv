@@ -1,0 +1,17 @@
+id_cliente,nome,cidade,estado,regiao,segmento
+1,Supermercado Bom Preco,Sao Paulo,SP,Sudeste,Varejo
+2,Distribuidora Norte Sul,Belo Horizonte,MG,Sudeste,Atacado
+3,Bar do Ze,Rio de Janeiro,RJ,Sudeste,Bar/Restaurante
+4,Rede Economia Brasil,Curitiba,PR,Sul,Varejo
+5,Atacadao Central,Porto Alegre,RS,Sul,Atacado
+6,Empório da Praia,Florianopolis,SC,Sul,Varejo
+7,Conveniencia 24h Salvador,Salvador,BA,Nordeste,Varejo
+8,Distribuidora Recife,Recife,PE,Nordeste,Atacado
+9,Boteco do Sol,Fortaleza,CE,Nordeste,Bar/Restaurante
+10,Mercado Amazonia,Manaus,AM,Norte,Varejo
+11,Supermercado Cerrado,Goiania,GO,Centro-Oeste,Varejo
+12,Bebidas Centro-Oeste,Cuiaba,MT,Centro-Oeste,Atacado
+13,Loja Online Heineken,Sao Paulo,SP,Sudeste,E-commerce
+14,Eventos Premium,Sao Paulo,SP,Sudeste,Eventos
+15,Adega do Bairro,Campinas,SP,Sudeste,Varejo
+16,Rede Super Sul,Londrina,PR,Sul,Varejo

@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Journals temporarios do SQLite (o banco db/heineken.db e versionado de proposito)
+db/*.db-journal
+db/*.db-wal
+db/*.db-shm
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

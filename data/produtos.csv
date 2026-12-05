@@ -1,0 +1,9 @@
+id_produto,nome,categoria,embalagem,preco_unitario
+1,Heineken Lager 330ml,Cerveja Pilsen,Long Neck,4.49
+2,Heineken Lager 600ml,Cerveja Pilsen,Garrafa,8.99
+3,Heineken Lager Lata 350ml,Cerveja Pilsen,Lata,3.79
+4,Heineken 0.0 Long Neck 330ml,Sem Alcool,Long Neck,4.99
+5,Heineken 0.0 Lata 350ml,Sem Alcool,Lata,4.19
+6,Heineken Draft 1L,Chope,Barril 1L,14.9
+7,Heineken Chope 50L,Chope,Barril 50L,649.0
+8,Heineken Pack 6x330ml,Cerveja Pilsen,Pack,24.9
